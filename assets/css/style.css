@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+:root {
+    --primary-color: rgb(107, 34, 139);
+    --primary-color-darker: rgb(142, 46, 186);
+}
+
+* {
+    box-sizing: border-box;
+    outline: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: url('../img/background.png') no-repeat center center fixed;
+    background-size: cover;
+    background-position: center;
+    font-family: 'Open sans', sans-serif;
+    font-size: 1.3em;
+    line-height: 1.5em;
+}
+
+h1 {
+    text-align: center;
+}
+
+.container {
+    max-width: 640px;
+    margin: 50px auto;
+    padding: 20px;
+    background: transparent;
+    border: 2px solid rgba( 255, 255, 255, .2);
+    border-radius: 5px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+}
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+.input-tarefa {
+    flex: 1;
+    font-size: 20px;
+    height: 50px;
+    padding: 0 15px;
+    border-radius: 5px;
+}
+
+
+.input-tarefa:focus {
+    outline: 1px solid var(--primary-color);
+}
+.input-tarefa::placeholder {
+    font-size: 15px;
+}
+
+.btn-tarefa {
+    padding-top: 5px;
+    border-radius: 30px;
+}
+
+button {
+    border: none;
+    border-radius: 5px;
+    background: var(--primary-color);
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--primary-color-darker);
+}
+
+.apagar {
+    color: #fff;
+    font-size: 12px;
+    font-weight: 100;
+    height: 20px;
+    margin: 3px;
+}
